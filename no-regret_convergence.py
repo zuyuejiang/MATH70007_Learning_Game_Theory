@@ -1,14 +1,12 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-# Imports from existing modules
 from colonel_blotto import ColonelBlottoGame
 from no_regret import NoRegretAgent
 from game_utils import compute_payoff_matrix
 
 class BlottoTrainer:
     def __init__(self, S=5, N=3):
-        # Use existing Game logic
         self.game = ColonelBlottoGame(S, N)
         self.num_actions = self.game.num_actions
         self.actions = self.game.actions
